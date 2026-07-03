@@ -1,0 +1,18 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_configure:
+
+override_dh_auto_build:
+
+override_dh_auto_install:
+
+override_dh_auto_test:
+	PYTHONPATH=src python3 -m unittest discover -s tests -v
+	python3 -m py_compile extensions/cvs-filemanager-icons.py src/cvs_filemanager_icons_core.py
+
+override_dh_auto_clean:
+	find . -type d -name __pycache__ -prune -exec rm -rf {} +
+	find . -type f -name '*.py[co]' -delete

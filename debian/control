@@ -1,0 +1,62 @@
+Source: cvs-filemanager-icons
+Section: utils
+Priority: optional
+Maintainer: Reaper <JohnGrimmReaper@disroot.org>
+Build-Depends: debhelper-compat (= 13), python3
+Standards-Version: 4.7.0
+Rules-Requires-Root: no
+Homepage: https://github.com/johngrimmreaper/cvs-filemanager-icons
+Vcs-Browser: https://github.com/johngrimmreaper/cvs-filemanager-icons
+Vcs-Git: https://github.com/johngrimmreaper/cvs-filemanager-icons.git
+
+Package: cvs-filemanager-icons-common
+Architecture: all
+Multi-Arch: foreign
+Depends: hicolor-icon-theme, ${misc:Depends}
+Description: common files for CVS file-manager emblems
+ This package provides common icon assets and pure Python status helpers for
+ lightweight CVS emblem extensions.
+ .
+ Install one of the file-manager-specific packages to enable the extension.
+
+Package: nemo-cvs-filemanager-icons
+Architecture: all
+Depends:
+ cvs-filemanager-icons-common (= ${binary:Version}),
+ cvs,
+ nemo,
+ nemo-python,
+ python3,
+ python3-gi,
+ ${misc:Depends}
+Description: CVS status emblems for Nemo
+ This package adds lightweight CVS working-tree status emblems to the Nemo file
+ manager.
+
+Package: caja-cvs-filemanager-icons
+Architecture: all
+Depends:
+ cvs-filemanager-icons-common (= ${binary:Version}),
+ cvs,
+ caja,
+ python3,
+ python3-caja,
+ python3-gi,
+ ${misc:Depends}
+Description: CVS status emblems for Caja
+ This package adds lightweight CVS working-tree status emblems to the Caja file
+ manager.
+
+Package: nautilus-cvs-filemanager-icons
+Architecture: all
+Depends:
+ cvs-filemanager-icons-common (= ${binary:Version}),
+ cvs,
+ nautilus,
+ python3,
+ python3-gi,
+ python3-nautilus,
+ ${misc:Depends}
+Description: CVS status emblems for Nautilus
+ This package adds lightweight CVS working-tree status emblems to the Nautilus
+ file manager.

@@ -1,0 +1,5 @@
+cvs-filemanager-icons (0.1.0-1) UNRELEASED; urgency=medium
+
+  * Initial Debian packaging.
+
+ -- Reaper <JohnGrimmReaper@disroot.org>  Fri, 03 Jul 2026 19:31:52 +0000
