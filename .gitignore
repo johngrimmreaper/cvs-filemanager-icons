@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+/build/
+/debian/.debhelper/
+/debian/debhelper-build-stamp
+/debian/files
+/debian/*.substvars
+/debian/*.debhelper.log
+*.build
+*.buildinfo
+*.changes
+*.dsc
+*.deb
+*.debian.tar.*
+*.orig.tar.*

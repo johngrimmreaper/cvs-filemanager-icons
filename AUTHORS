@@ -1,0 +1,11 @@
+cvs-filemanager-icons authors
+=============================
+
+Reaper <JohnGrimmReaper@disroot.org>
+  CVS status implementation, file-manager integration, Debian packaging, and
+  icon adaptation for this project.
+
+Chris Billington
+  Original git-nautilus-icons author. This project follows the lightweight
+  architecture and general idea of git-nautilus-icons while implementing CVS
+  status handling independently.
