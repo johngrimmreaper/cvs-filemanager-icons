@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24">
+  <title>Modified</title>
+  <circle cx="12" cy="12" r="10.5" fill="#c77700" stroke="#1f1f1f" stroke-width="1.5"/>
+  <circle cx="12" cy="12" r="8.25" fill="none" stroke="#ffffff" stroke-opacity="0.35" stroke-width="1"/>
+  <text x="12" y="15.5" text-anchor="middle" font-family="DejaVu Sans, Liberation Sans, sans-serif" font-size="20" font-weight="700" fill="#ffffff">M</text>
+</svg>
